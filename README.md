@@ -117,7 +117,7 @@ for a guided tour.
 
 ## Compatibility
 
-- **Python** 3.10 to 3.14
+- **Python** 3.11 to 3.14
 - **Django** 4.2, 5.0, 5.1, 5.2, 6.0, 6.1
 
 ## Development

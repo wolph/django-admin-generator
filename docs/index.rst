@@ -29,7 +29,7 @@ Stop hand-writing admin.py
 Generate an admin in one command
 --------------------------------
 
-Install the package on Python 3.10 or later and add it to ``INSTALLED_APPS``:
+Install the package on Python 3.11 or later and add it to ``INSTALLED_APPS``:
 
 .. code-block:: console
 
