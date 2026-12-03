@@ -9,7 +9,7 @@ description = 'Django Admin Generator is a management command to automatically g
 readme = 'README.md'
 license = 'BSD-3-Clause'
 license-files = ['LICENSE']
-requires-python = '>=3.10'
+requires-python = '>=3.11'
 authors = [{ name = 'Rick van Hattem', email = 'Wolph@Wol.ph' }]
 keywords = ['django', 'admin', 'generator', 'scaffold']
 classifiers = [
@@ -28,7 +28,6 @@ classifiers = [
     'Programming Language :: Python',
     'Programming Language :: Python :: 3',
     'Programming Language :: Python :: 3 :: Only',
-    'Programming Language :: Python :: 3.10',
     'Programming Language :: Python :: 3.11',
     'Programming Language :: Python :: 3.12',
     'Programming Language :: Python :: 3.13',
@@ -124,7 +123,7 @@ exclude_lines = [
 source = ['django_admin_generator']
 
 [tool.mypy]
-python_version = '3.10'
+python_version = '3.11'
 strict = true
 packages = ['django_admin_generator']
 plugins = ['mypy_django_plugin.main']
