@@ -88,8 +88,9 @@ module-name = 'django_admin_generator'
 DJANGO_SETTINGS_MODULE = 'test_project.settings'
 pythonpath = ['.']
 python_files = ['test_*.py', '*_tests.py']
-testpaths = ['test_project']
+testpaths = ['django_admin_generator', 'test_project']
 addopts = [
+    '--doctest-modules',
     '--cov=django_admin_generator',
     '--cov-report=term-missing',
     '--cov-report=html',
